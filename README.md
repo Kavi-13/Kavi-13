@@ -1,4 +1,7 @@
 ## Hi there 👋
+<p align="center">
+  <img src="./Kaviraj P R_ Systems, AI and Automation.png" alt="Kaviraj P R" width="100%" />
+</p>
 
 <!--
 **Kavi-13/Kavi-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
